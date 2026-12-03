@@ -33,7 +33,7 @@ class Product
 
         total_bill = price * total_sales;
 
-        cout << "\n______ Product Details______" << endl;
+        
         cout << "Product Price: " << price << endl;
         cout << "Total Sales for 12 Months: " << total_sales << endl;
         cout << "Total Bill: " << total_bill << endl;
